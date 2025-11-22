@@ -9,8 +9,14 @@ export const Navbar = () => {
 					<span className="navbar-brand mb-0 h1">React Boilerplate</span>
 				</Link>
 				<div className="ml-auto">
-					<Link to="/demo">
-						<button className="btn btn-primary">Check the Context in action</button>
+					<Link to="/SignUp">
+						<button className="btn btn-primary">Sign Up</button>
+					</Link>
+					<Link to="/Login">
+						<button className="btn btn-primary">Login</button>
+					</Link>
+					<Link to="/Private">
+						<button className="btn btn-primary">Private</button>
 					</Link>
 				</div>
 			</div>

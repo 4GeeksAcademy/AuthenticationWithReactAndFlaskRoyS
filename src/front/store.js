@@ -12,13 +12,14 @@ export const initialStore=()=>{
         title: "Do my homework",
         background: null,
       }
-    ]
+    ],
+    backendUrl: import.meta.env.VITE_BACKEND_URL
   }
 }
 
 export default function storeReducer(store, action = {}) {
   switch(action.type){
-    case 'set_hello':
+    case "authenticate":
       return {
         ...store,
         message: action.payload
